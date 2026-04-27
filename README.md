@@ -32,3 +32,5 @@
 
 ### Тестирование
 
+<img width="539" height="427" alt="Снимок экрана 2026-04-27 220951" src="https://github.com/user-attachments/assets/9fa663eb-821b-45ac-9835-ae98125680b6" />
+
